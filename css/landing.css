@@ -1,0 +1,32 @@
+/* Shared layout for the Jalna service pages (interior designer, modular kitchen, renovation). */
+.lp { padding-top: 96px; }
+.lp section { padding: clamp(56px, 8vw, 110px) var(--pad); border-bottom: 1px solid var(--line); }
+.lp h1 { font: 300 clamp(40px, 6.5vw, 92px)/1 var(--serif); letter-spacing: -.015em; max-width: 14em; }
+.lp h2 { font-size: clamp(32px, 4.6vw, 60px); margin-bottom: 18px; }
+.lp h3 { font: 400 26px/1.15 var(--serif); margin-bottom: 8px; color: var(--gold-2); }
+.lp p { color: var(--muted); max-width: 720px; }
+.lp__intro { margin-top: 24px; font-size: 18px; }
+.lp__ctas { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 36px; }
+.lp__ctas .btn { display: inline-block; }
+.lp__ghost { padding: 17px 32px; border: 1px solid var(--gold); color: var(--gold-2); font-size: 12px; letter-spacing: .3em; text-transform: uppercase; }
+.lp__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 40px; }
+.lp__grid > div { background: var(--bg); padding: 32px 28px; }
+.lp__gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px; margin-top: 40px; }
+.lp__gallery figure img { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; }
+.lp__gallery figcaption { margin-top: 10px; font-size: 12px; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); }
+.lp__steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 32px; margin-top: 40px; }
+.lp__steps li { counter-increment: s; }
+.lp__steps li::before { content: "0" counter(s); display: block; font: 300 18px var(--serif); color: var(--gold); margin-bottom: 10px; }
+.lp__faq details { border-top: 1px solid var(--line); padding: 22px 0; max-width: 860px; }
+.lp__faq details:last-child { border-bottom: 1px solid var(--line); }
+.lp__faq summary { cursor: pointer; font: 400 22px/1.3 var(--serif); color: var(--ink); list-style: none; }
+.lp__faq summary::after { content: "+"; float: right; color: var(--gold); }
+.lp__faq details[open] summary::after { content: "−"; }
+.lp__faq details p { margin-top: 12px; }
+.lp__areas { margin-top: 18px; }
+.lp__crumbs { font-size: 12px; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); margin-bottom: 28px; }
+.lp__crumbs a { color: var(--gold-2); }
+.lp__related { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.lp__related a { padding: 12px 20px; border: 1px solid var(--line); color: var(--gold-2); font-size: 13px; transition: border-color .3s; }
+.lp__related a:hover { border-color: var(--gold); }
+.nav { background: rgba(11, 10, 9, .9); border-bottom: 1px solid var(--line); }
