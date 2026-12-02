@@ -26,6 +26,7 @@
 .lp__areas { margin-top: 18px; }
 .lp__crumbs { font-size: 12px; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); margin-bottom: 28px; }
 .lp__crumbs a { color: var(--gold-2); }
+.lp__related-title { margin-top: 48px; }
 .lp__related { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .lp__related a { padding: 12px 20px; border: 1px solid var(--line); color: var(--gold-2); font-size: 13px; transition: border-color .3s; }
 .lp__related a:hover { border-color: var(--gold); }
