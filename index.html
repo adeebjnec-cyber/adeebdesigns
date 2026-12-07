@@ -20,46 +20,215 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "@id": "https://adeebdesigns.in/#business",
-    "name": "Adeeb Shaikh Designs",
-    "alternateName": ["ASD", "3D Visualization By Adeeb", "Adeeb Designs"],
-    "telephone": "+91 74999 85498",
-    "hasMap": "https://share.google/27DT26hdGk3DkQiiq",
-    "description": "Turnkey interior designer and 3D visualization studio in Jalna, Maharashtra: interior design, site execution, exterior elevation rendering and walkthrough animation.",
-    "url": "https://adeebdesigns.in/",
-    "image": "https://adeebdesigns.in/assets/og.jpg",
-    "logo": "https://adeebdesigns.in/assets/favicon.svg",
-    "email": "adeeb.jnec@gmail.com",
-    "founder": { "@type": "Person", "name": "Adeeb" },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Jalna",
-      "addressRegion": "Maharashtra",
-      "postalCode": "431203",
-      "addressCountry": "IN"
-    },
-    "areaServed": [
-      { "@type": "City", "name": "Jalna" },
-      { "@type": "City", "name": "Chhatrapati Sambhajinagar (Aurangabad)" },
-      { "@type": "State", "name": "Maharashtra" },
-      { "@type": "Country", "name": "India" }
-    ],
-    "sameAs": [
-      "https://www.instagram.com/er.adeeb/",
-      "https://www.linkedin.com/in/eradeeb/"
-    ],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "3D visualization services in Jalna",
-      "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Turnkey interior design and execution", "areaServed": "Jalna" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Home renovation design and execution", "areaServed": "Jalna" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interior 3D visualization and rendering", "areaServed": "Jalna" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Exterior elevation 3D rendering", "areaServed": "Jalna" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3D walkthrough animation", "areaServed": "Jalna" } }
-      ]
-    }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://adeebdesigns.in/#website",
+        "url": "https://adeebdesigns.in/",
+        "name": "Adeeb Shaikh Designs",
+        "alternateName": "3D Visualization By Adeeb",
+        "inLanguage": "en-IN",
+        "publisher": {
+          "@id": "https://adeebdesigns.in/#business"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://adeebdesigns.in/#adeeb",
+        "name": "Adeeb Shaikh",
+        "jobTitle": "Interior designer and 3D visualization artist",
+        "worksFor": {
+          "@id": "https://adeebdesigns.in/#business"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Jalna, Maharashtra, India"
+        },
+        "knowsAbout": [
+          "Interior design",
+          "Turnkey interior execution",
+          "Modular kitchen design",
+          "False ceiling design",
+          "3D elevation design",
+          "Architectural 3D rendering",
+          "Walkthrough animation"
+        ],
+        "sameAs": [
+          "https://www.instagram.com/er.adeeb/",
+          "https://www.linkedin.com/in/eradeeb/"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://adeebdesigns.in/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who is a good turnkey interior designer in Jalna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Adeeb Shaikh Designs is a turnkey interior designer and 3D visualization studio in Jalna, Maharashtra (431203). The studio designs homes, flats, shops and salons, shows every room in photoreal 3D before work starts, then builds it on site and hands it over ready to move in. Call or WhatsApp 074999 85498."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does turnkey interior design include?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Design, 3D views, material selection, carpentry, modular kitchen and wardrobes, false ceiling, electrical, painting, site supervision and the final clean-up and handover. You deal with one person from the first drawing to the keys. Design-only is also available if you have your own contractor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why see my interior in 3D before it is built?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A photoreal 3D view shows the exact colours, laminates, tiles, furniture sizes and lighting before you buy material or pay for labour. Changes are made on screen instead of breaking and rebuilding on site, which saves money and avoids disputes with contractors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does interior design cost in Jalna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Interior design with Adeeb Shaikh Designs is affordable. For your exact price, contact the owner, Adeeb Shaikh, directly: call or WhatsApp +91 74999 85498. Send your house plan or room sizes and you get a clear quote within 24 hours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you make 3D house elevations and walkthroughs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. 3D front elevations for bungalows, row houses and G+1 / G+2 buildings in day and night views, plus interior and exterior renders and walkthrough animations for architects, builders and developers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which areas do you serve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jalna city and Jalna district (Ambad, Badnapur, Bhokardan, Partur, Ghansawangi, Mantha, Jafrabad), Chhatrapati Sambhajinagar (Aurangabad) and the rest of Maharashtra. 3D rendering is also done online for clients across India, the Gulf and Europe."
+            }
+          }
+        ]
+      },
+      {
+        "@type": [
+          "ProfessionalService",
+          "HomeAndConstructionBusiness"
+        ],
+        "@id": "https://adeebdesigns.in/#business",
+        "name": "Adeeb Shaikh Designs",
+        "alternateName": [
+          "ASD",
+          "3D Visualization By Adeeb",
+          "Adeeb Designs"
+        ],
+        "telephone": "+91 74999 85498",
+        "hasMap": "https://share.google/27DT26hdGk3DkQiiq",
+        "description": "Turnkey interior designer and 3D visualization studio in Jalna, Maharashtra: interior design, site execution, exterior elevation rendering and walkthrough animation.",
+        "url": "https://adeebdesigns.in/",
+        "image": "https://adeebdesigns.in/assets/og.jpg",
+        "logo": "https://adeebdesigns.in/assets/favicon.svg",
+        "email": "adeeb.jnec@gmail.com",
+        "founder": {
+          "@id": "https://adeebdesigns.in/#adeeb"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Jalna",
+          "addressRegion": "Maharashtra",
+          "postalCode": "431203",
+          "addressCountry": "IN"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Jalna"
+          },
+          {
+            "@type": "City",
+            "name": "Chhatrapati Sambhajinagar (Aurangabad)"
+          },
+          {
+            "@type": "State",
+            "name": "Maharashtra"
+          },
+          {
+            "@type": "Country",
+            "name": "India"
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/er.adeeb/",
+          "https://www.linkedin.com/in/eradeeb/"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "3D visualization services in Jalna",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Turnkey interior design and execution",
+                "areaServed": "Jalna"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Home renovation design and execution",
+                "areaServed": "Jalna"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Interior 3D visualization and rendering",
+                "areaServed": "Jalna"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Exterior elevation 3D rendering",
+                "areaServed": "Jalna"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "3D walkthrough animation",
+                "areaServed": "Jalna"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://adeebdesigns.in/",
+        "url": "https://adeebdesigns.in/",
+        "name": "Interior design 3D visualization and rendering in Jalna, Maharashtra 431203",
+        "headline": "Interior Designer & 3D Visualization in Jalna | By Adeeb",
+        "about": {
+          "@id": "https://adeebdesigns.in/#business"
+        },
+        "author": {
+          "@id": "https://adeebdesigns.in/#adeeb"
+        },
+        "publisher": {
+          "@id": "https://adeebdesigns.in/#business"
+        },
+        "dateModified": "2026-12-07",
+        "inLanguage": "en-IN"
+      }
+    ]
   }
   </script>
   <meta property="og:url" content="https://adeebdesigns.in/">
@@ -71,7 +240,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=riyora1-seo4">
+  <link rel="stylesheet" href="css/style.css?v=riyora1-aeo1">
   <script>
     // Real visible height, so the intro "A" matches the 3D lamp on phones too
     (function () {
@@ -180,6 +349,19 @@
         <p id="aboutText">I'm Adeeb, a 3D visualization artist based in Jalna, Maharashtra, working with homeowners, interior designers, builders, developers and architectural firms in Jalna and across India, the Gulf and Europe. I turn drawings into images that help projects get approved, funded and sold.</p>
         <div class="clocks" id="clocks"></div>
       </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="section-head">
+        <p class="kicker">Questions</p>
+        <h2>Interior design &amp; 3D in Jalna: quick answers</h2>
+      </div>
+      <details><summary>Who is a good turnkey interior designer in Jalna?</summary><p>Adeeb Shaikh Designs is a turnkey interior designer and 3D visualization studio in Jalna, Maharashtra (431203). The studio designs homes, flats, shops and salons, shows every room in photoreal 3D before work starts, then builds it on site and hands it over ready to move in. Call or WhatsApp 074999 85498.</p></details>
+      <details><summary>What does turnkey interior design include?</summary><p>Design, 3D views, material selection, carpentry, modular kitchen and wardrobes, false ceiling, electrical, painting, site supervision and the final clean-up and handover. You deal with one person from the first drawing to the keys. Design-only is also available if you have your own contractor.</p></details>
+      <details><summary>Why see my interior in 3D before it is built?</summary><p>A photoreal 3D view shows the exact colours, laminates, tiles, furniture sizes and lighting before you buy material or pay for labour. Changes are made on screen instead of breaking and rebuilding on site, which saves money and avoids disputes with contractors.</p></details>
+      <details><summary>How much does interior design cost in Jalna?</summary><p>Interior design with Adeeb Shaikh Designs is affordable. For your exact price, contact the owner, Adeeb Shaikh, directly: call or WhatsApp <a href="tel:+917499985498">+91 74999 85498</a>. Send your house plan or room sizes and you get a clear quote within 24 hours.</p></details>
+      <details><summary>Do you make 3D house elevations and walkthroughs?</summary><p>Yes. 3D front elevations for bungalows, row houses and G+1 / G+2 buildings in day and night views, plus interior and exterior renders and walkthrough animations for architects, builders and developers.</p></details>
+      <details><summary>Which areas do you serve?</summary><p>Jalna city and Jalna district (Ambad, Badnapur, Bhokardan, Partur, Ghansawangi, Mantha, Jafrabad), Chhatrapati Sambhajinagar (Aurangabad) and the rest of Maharashtra. 3D rendering is also done online for clients across India, the Gulf and Europe.</p></details>
     </section>
 
     <section class="contact" id="contact">

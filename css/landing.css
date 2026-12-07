@@ -31,3 +31,9 @@
 .lp__related a { padding: 12px 20px; border: 1px solid var(--line); color: var(--gold-2); font-size: 13px; transition: border-color .3s; }
 .lp__related a:hover { border-color: var(--gold); }
 .nav { background: rgba(11, 10, 9, .9); border-bottom: 1px solid var(--line); }
+.lp__byline { margin-top: 22px; font-size: 13px; letter-spacing: .06em; color: var(--muted); }
+.lp__byline a { color: var(--gold-2); }
+.lp__facts { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); margin-top: 28px; max-width: 980px; }
+.lp__facts li { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 20px; font-size: 15px; color: var(--ink); }
+.lp__facts b { display: block; font-weight: 500; font-size: 10px; letter-spacing: .25em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+.lp__facts a { color: var(--gold-2); }
